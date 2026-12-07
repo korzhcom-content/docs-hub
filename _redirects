@@ -1,0 +1,7 @@
+# docs.korzh.com routing. Netlify applies the first rule that matches, top to bottom.
+
+# Analytics, as on korzh.com (korzhcom-website source/_redirects): the docs pages load the website's
+# collector script by this same-origin path, and it reports to /t/*, so neither call is third-party.
+# The docs sites' tools/analytics.js loads it on docs.korzh.com; moving either path stops the counting.
+/assets/js/analytics.js   https://korzh.com/assets/js/analytics.js   200!
+/t/*                      https://account.korzh.com/api/t/:splat     200!
