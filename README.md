@@ -11,3 +11,7 @@ that serves each product's docs from its own Netlify site.
 
 A static site with no build step: `index.html`, `404.html` and `_redirects` (proxies to the docs sites
 and the redirects for old documentation URLs). Being set up; work happens on `dev`, `main` publishes.
+
+`_redirects` also proxies the website's analytics collector (`/assets/js/analytics.js`) and the
+collector endpoint (`/t/*` → `account.korzh.com`), as korzh.com does, so the docs pages count their
+page views same-origin; the docs sites' `tools/analytics.js` loads them on this host.
