@@ -1,0 +1,3 @@
+# docs.korzh.com - static, no build step. See README.md.
+[build]
+  publish = "."
