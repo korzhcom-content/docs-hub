@@ -1041,9 +1041,9 @@
 /easyquery-js/api-reference-7x  /easyquery-js/api/  301
 # END js-api-map
 
-# The docs sites, proxied (200!). They point at each site's dev branch deploy until the cutover, when they
-# switch to the production sites (docs.korzh.com plan, step 6.3). The .NET rule keeps the trailing slash its
-# korzh.com proxy has always had.
-/easyquery-net/*  https://dev--easyquerynet-docs-dev.netlify.app/easyquery-net/:splat/  200!
-/easyquery-js/*   https://dev--easyqueryjs-docs-dev.netlify.app/easyquery-js/:splat    200!
-/ersk/*           https://dev--ersk-docs-dev.netlify.app/ersk/:splat                    200!
+# The docs sites, proxied (200!) to each site's production deploy, built from its repository's main. Before the
+# cutover (docs.korzh.com plan, step 6.3) they pointed at the dev branch deploys. The .NET rule keeps the trailing
+# slash its korzh.com proxy has always had.
+/easyquery-net/*  https://easyquerynet-docs-astro.netlify.app/easyquery-net/:splat/  200!
+/easyquery-js/*   https://easyqueryjs-docs-astro.netlify.app/easyquery-js/:splat    200!
+/ersk/*           https://ersk-docs-astro.netlify.app/ersk/:splat                    200!
