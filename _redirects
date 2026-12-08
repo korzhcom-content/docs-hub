@@ -1041,6 +1041,11 @@
 /easyquery-js/api-reference-7x  /easyquery-js/api/  301
 # END js-api-map
 
+# Retired docs pages, sent to the closest page that exists.
+/easyquery-net/tutorials/add-new-operator-in-model  /easyquery-net/tutorials/add-new-operator  301
+/easyquery-js/getting-started/query-builder-php  /easyquery-js/easyquery-web-service-api  301
+/easyquery-js/getting-started/javascript-query-builder-with-nodejs  /easyquery-js/easyquery-web-service-api  301
+
 # The docs sites, proxied (200!) to each site's production deploy, built from its repository's main. Before the
 # cutover (docs.korzh.com plan, step 6.3) they pointed at the dev branch deploys. The .NET rule keeps the trailing
 # slash its korzh.com proxy has always had.

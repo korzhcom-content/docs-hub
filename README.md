@@ -22,7 +22,7 @@ branch deploy at `dev--korzh-docs.netlify.app`, pull requests get deploy preview
 
 ## Routing (`_redirects`)
 
-Netlify applies the first rule that matches, top to bottom. The file has four parts, in this order:
+Netlify applies the first rule that matches, top to bottom. The file has five parts, in this order:
 
 1. **Analytics.** `/assets/js/analytics.js` → korzh.com and `/t/*` → `account.korzh.com/api/t/`, as korzh.com
    proxies them, so the docs pages count their page views same-origin. The docs sites' `tools/analytics.js`
@@ -31,7 +31,9 @@ Netlify applies the first rule that matches, top to bottom. The file has four pa
    (`/easyquery-net/api-reference/...`) → its docfx page under `/easyquery-net/api/`.
 3. **The JS API map** (`# BEGIN js-api-map`, 361 rules, 301): every page of the old `api-reference-7x/` →
    its typedoc page under `/easyquery-js/api/`.
-4. **The proxies** (`200!`): `/easyquery-net/*`, `/easyquery-js/*`, `/ersk/*` → the docs site that serves
+4. **Retired pages** (301): docs pages that no longer exist → the closest page that does (a few hand-written
+   rules; add one when a page is removed or renamed without a redirect of its own).
+5. **The proxies** (`200!`): `/easyquery-net/*`, `/easyquery-js/*`, `/ersk/*` → the docs site that serves
    that base path. They must come last: they match everything under their base, the old API paths included.
 
 Old korzh.com docs URLs (`korzh.com/easyquery/docs/...` and the others) are redirected by the website's own
