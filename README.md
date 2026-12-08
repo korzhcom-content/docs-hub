@@ -3,11 +3,11 @@
 The site behind **docs.korzh.com**: the index page of Korzh.com's product documentation and the routing
 that serves each product's docs from its own Netlify site.
 
-| Path | Product | Docs repository | Netlify site proxied (until the cutover) |
+| Path | Product | Docs repository | Netlify site proxied |
 |---|---|---|---|
-| `/easyquery-net/` | EasyQuery.NET (docs + API reference) | `korzhcom-content/easyquery.net-docs-astro` | `dev--easyquerynet-docs-dev.netlify.app` |
-| `/easyquery-js/` | EasyQuery.JS (docs + API reference) | `korzhcom-content/easyquery.js-docs` | `dev--easyqueryjs-docs-dev.netlify.app` |
-| `/ersk/` | EasyReport Starter Kit | `korzhcom-content/ersk-docs` | `dev--ersk-docs-dev.netlify.app` |
+| `/easyquery-net/` | EasyQuery.NET (docs + API reference) | `korzhcom-content/easyquery.net-docs-astro` | `easyquerynet-docs-astro.netlify.app` (production, from `main`) |
+| `/easyquery-js/` | EasyQuery.JS (docs + API reference) | `korzhcom-content/easyquery.js-docs` | `easyqueryjs-docs-astro.netlify.app` (production, from `main`) |
+| `/ersk/` | EasyReport Starter Kit | `korzhcom-content/ersk-docs` | `ersk-docs-astro.netlify.app` (production, from `main`) |
 
 A static site with no build step, deployed by Netlify (site `korzh-docs`; `main` is production, `dev` has a
 branch deploy at `dev--korzh-docs.netlify.app`, pull requests get deploy previews). Work happens on `dev`;
