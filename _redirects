@@ -319,7 +319,7 @@
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-services-namespace/easyqueryoptionsextentionsauth-class  /easyquery-net/api/korzh.easyquery.services.easyqueryoptionsextentionsauth  301
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-services-namespace/eqsessioncachingservice-class  /easyquery-net/api/korzh.easyquery.services.eqsessioncachingservice  301
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-builder-namespace  /easyquery-net/api/microsoft.aspnetcore.builder  301
-/easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-builder-namespace/easyqueryendpointroutebuilderextensions-class  /easyquery-net/api/microsoft.aspnetcore.builder  301
+/easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-builder-namespace/easyqueryendpointroutebuilderextensions-class  /easyquery-net/api/microsoft.aspnetcore.builder.easyqueryendpointroutebuilderextensions  301
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-builder-namespace/easyquerymiddlewareextensions-class  /easyquery-net/api/microsoft.aspnetcore.builder.easyquerymiddlewareextensions  301
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-http-namespace  /easyquery-net/api/microsoft.aspnetcore.http  301
 /easyquery-net/api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-http-namespace/httpresponseextensions-class  /easyquery-net/api/microsoft.aspnetcore.http.httpresponseextensions  301
@@ -451,8 +451,8 @@
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractor-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.dbcontextmodelextractor  301
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractorexception-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.dbcontextmodelextractorexception  301
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractoroptions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.dbcontextmodelextractoroptions  301
-/easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/entityframeworkcore2extensions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.entityframeworkcore2extensions  301
-/easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/entityframeworkcore3plusextensions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore  301
+/easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/entityframeworkcore2extensions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.entityframeworkcore3plusextensions  301
+/easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/entityframeworkcore3plusextensions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.entityframeworkcore3plusextensions  301
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/entityframeworkcoreextensions-class  /easyquery-net/api/korzh.easyquery.entityframeworkcore.entityframeworkcoreextensions  301
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-services-namespace  /easyquery-net/api/korzh.easyquery.services  301
 /easyquery-net/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-services-namespace/dbcontextmodelloader-class  /easyquery-net/api/korzh.easyquery.services.dbcontextmodelloader  301
