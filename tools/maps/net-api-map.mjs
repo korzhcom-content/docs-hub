@@ -2,11 +2,14 @@
 // Redirect map: the old EasyQuery.NET API reference (Markdown pages made by AistDoc, one per type, in the docs
 // repo's src/content/docs/api-reference/) -> the docfx pages that replaced it (/easyquery-net/api/).
 //
-// Kept to document how the map was made; it was run once, against easyquery.net-docs before the old folder
-// was deleted (docs.korzh.com plan, step 4.2). It needs that folder and a local docfx build:
+// Made in the docs.korzh.com plan, step 4.2, and run again when the docfx build changes which types have a page.
+// It needs the old folder (deleted in easyquery.net-docs 2f4604c) and a local docfx build, side by side:
 //
 //   cd ../easyquery.net-docs && npm run apiref:build        (fills public/api/)
-//   node tools/maps/net-api-map.mjs [--docs ../easyquery.net-docs]
+//   git archive 2f4604c^ src/content/docs/api-reference | tar -x -C <dir>
+//   node tools/add-indexes.js <dir>/src/content/docs        (the namespace index.md files were never committed)
+//   cp -r public <dir>/
+//   cd ../docs-hub && node tools/maps/net-api-map.mjs --docs <dir>
 //
 // It rewrites the block between "# BEGIN net-api-map" and "# END net-api-map" in _redirects and fails, writing
 // nothing, if any target page is missing from the docfx build.
@@ -39,13 +42,13 @@ const REMOVED = {
     'korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-coloptions-class': 'easydata-core/easydata-aggregation-namespace/aggregationsettings-class',
 }
 
-// Types the old reference had but the docfx build does not: they exist only in the packages' netcoreapp3.1+ /
-// net5.0+ builds, and build-api.mjs documents netstandard2.0 (docfx fails with CS0518 on the newer assemblies,
-// tried 2026-12-07). Until the generator covers them, their old pages go to their namespace page. When it
-// does, the script fails on this table ("now in the build") — delete the entry and run it again.
+// Types the old reference had but the docfx build does not, and the page their old URL goes to instead.
+// build-api.mjs documents Korzh.EasyQuery.EntityFrameworkCore.Relational at net8.0 (apiref.json "frameworks"),
+// which has EntityFrameworkCore3PlusExtensions in place of the EF Core 2-only class (same six methods). If a
+// later build brings a type back, the script fails on this table ("now in the build") — delete the entry and
+// run it again.
 const NOT_IN_DOCFX = {
-    'Microsoft.AspNetCore.Builder.EasyQueryEndpointRouteBuilderExtensions': 'Microsoft.AspNetCore.Builder',
-    'Korzh.EasyQuery.EntityFrameworkCore.EntityFrameworkCore3PlusExtensions': 'Korzh.EasyQuery.EntityFrameworkCore',
+    'Korzh.EasyQuery.EntityFrameworkCore.EntityFrameworkCore2Extensions': 'Korzh.EasyQuery.EntityFrameworkCore.EntityFrameworkCore3PlusExtensions',
 }
 
 // Split on any of `seps`, but not inside <...> (generic arguments). Copied from step 1's lib/naming.mjs.
