@@ -5,3 +5,7 @@ Allow: /
 Sitemap: https://docs.korzh.com/easyquery-net/sitemap-index.xml
 Sitemap: https://docs.korzh.com/easyquery-js/sitemap-index.xml
 Sitemap: https://docs.korzh.com/ersk/sitemap-index.xml
+
+# The API references are generated outside Astro and list their pages separately.
+Sitemap: https://docs.korzh.com/easyquery-net/api/sitemap.xml
+Sitemap: https://docs.korzh.com/easyquery-js/api/sitemap.xml
