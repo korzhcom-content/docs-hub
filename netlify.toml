@@ -1,3 +1,10 @@
 # docs.korzh.com - static, no build step. See README.md.
 [build]
   publish = "."
+
+# Keep the dev branch deploy (dev--korzh-docs.netlify.app) out of search results: Netlify marks deploy
+# previews noindex by itself, but not branch deploys. Headers declared in this file would apply to every
+# context, production included, so the dev build writes a _headers file instead. The proxied docs pages
+# don't get the header; their canonical URLs point to docs.korzh.com.
+[context.dev]
+  command = "printf '/*\\n  X-Robots-Tag: noindex\\n' > _headers"

@@ -17,7 +17,8 @@ branch deploy at `dev--korzh-docs.netlify.app`, pull requests get deploy preview
 |---|---|
 | `index.html`, `404.html`, `assets/`, `favicon.ico` | The index page (one card per product) and the not-found page |
 | `_redirects` | All the routing, below |
-| `netlify.toml` | Publish directory `.`, nothing else |
+| `robots.txt` | The sitemap of each product's docs |
+| `netlify.toml` | Publish directory `.`; the `dev` branch deploy also gets `X-Robots-Tag: noindex` |
 | `tools/maps/` | The scripts that generated the API redirect maps in `_redirects` |
 
 ## Routing (`_redirects`)
@@ -64,6 +65,7 @@ from the build. Old pages with no direct successor are listed by hand in the scr
    'https://docs.korzh.com'` in its `astro.config.mjs`, and build it into `dist/<product>/`.
 2. Add a proxy rule at the end of `_redirects`:
    `/<product>/*  https://<its Netlify site>.netlify.app/<product>/:splat  200!`.
-3. Add a card to `index.html` (and a link to `404.html`), and a row to the table above.
+3. Add a card to `index.html` (and a link to `404.html`), its sitemap to `robots.txt`, and a row to the
+   table above.
 4. If it used to live on korzh.com, redirect the old paths on the website (`source/_redirects`) to
    `https://docs.korzh.com/<product>/:splat`.
