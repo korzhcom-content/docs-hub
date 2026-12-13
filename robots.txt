@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# One sitemap per product: each docs site builds its own.
+Sitemap: https://docs.korzh.com/easyquery-net/sitemap-index.xml
+Sitemap: https://docs.korzh.com/easyquery-js/sitemap-index.xml
+Sitemap: https://docs.korzh.com/ersk/sitemap-index.xml
