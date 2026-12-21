@@ -3,9 +3,10 @@
 docs.korzh.com: a static index page plus `_redirects`, which proxies each product's docs site and redirects
 the old API reference URLs. `README.md` explains the routing and the order the rules must stay in.
 
-- The design and the plan live in the umbrella repository (`EasyQuery.All`):
-  `docs/superpowers/specs/2026-12-05-docs-korzh-com-design.md` and
-  `docs/superpowers/plans/2026-12-05-docs-korzh-com.md`.
+- The setup is summarized in the umbrella repository's (`EasyQuery.All`) `AGENTS.md`, in its `content/`
+  section. The original design and plan were removed from its `docs/` on 2026-12-21, once done; read them
+  there with `git show 07b459e:docs/superpowers/specs/2026-12-05-docs-korzh-com-design.md` (and
+  `…/plans/2026-12-05-docs-korzh-com.md`).
 - Work on `dev` (or a branch PR'd into `dev`); `main` is production.
 - `netlify/edge-functions/api-canonical.js` redirects the non-canonical forms of API page addresses; run
   `node --test tools/test` after changing it.
