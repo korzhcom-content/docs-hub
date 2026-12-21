@@ -9,7 +9,7 @@ that serves each product's docs from its own Netlify site.
 | `/easyquery-js/` | EasyQuery.JS (docs + API reference) | `korzhcom-content/easyquery.js-docs` | `easyqueryjs-docs-astro.netlify.app` (production, from `main`) |
 | `/ersk/` | EasyReport Starter Kit | `korzhcom-content/ersk-docs` | `ersk-docs-astro.netlify.app` (production, from `main`) |
 
-A static site with no build step, deployed by Netlify (site `korzh-docs`; `main` is production, `dev` has a
+A static site with no build step (plus one edge function, below), deployed by Netlify (site `korzh-docs`; `main` is production, `dev` has a
 branch deploy at `dev--korzh-docs.netlify.app`, pull requests get deploy previews). Work happens on `dev`;
 `main` publishes.
 
@@ -20,6 +20,7 @@ branch deploy at `dev--korzh-docs.netlify.app`, pull requests get deploy preview
 | `robots.txt` | The sitemap of each product's docs |
 | `netlify.toml` | Publish directory `.`; the `dev` branch deploy also gets `X-Robots-Tag: noindex` |
 | `tools/maps/` | The scripts that generated the API redirect maps in `_redirects` |
+| `netlify/edge-functions/api-canonical.js` | Sends the other forms of an API page's address to its canonical one (below); tests in `tools/test/` |
 
 ## Routing (`_redirects`)
 
@@ -43,6 +44,17 @@ of the way. Each docs site's own `netlify.toml` handles only its `/` (→ its st
 
 Targets in the maps are the URLs Netlify actually serves the generated pages at (Pretty URLs: lower case,
 no `.html`), so an old link takes one redirect, not two.
+
+### API pages: one address each (edge function)
+
+An API page is canonical at its path in lower case, without `.html` and without a trailing slash
+(`/easyquery-net/api/korzh.easyquery.query`). The docs sites redirect the other forms (`Korzh.EasyQuery.Query.html`,
+upper case, a trailing slash) themselves, but the `200!` proxies follow that redirect and answer 200, so here every
+form served the page, and Google picked the old `.html` addresses as canonical over ours (Search Console,
+2026-12). `netlify/edge-functions/api-canonical.js` runs on `/easyquery-net/api/*` and `/easyquery-js/api/*`
+before `_redirects` and answers such a request with a 301 to the canonical address. It leaves alone the API
+index, canonical pages, and the pages' files (`public/`, `images/`, `assets/`, `toc.html`, the sitemap and
+anything else with a file extension). `node --test tools/test` runs its tests.
 
 ### Regenerating a map
 
