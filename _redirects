@@ -1045,6 +1045,23 @@
 /easyquery-net/tutorials/add-new-operator-in-model  /easyquery-net/tutorials/add-new-operator  301
 /easyquery-js/getting-started/query-builder-php  /easyquery-js/easyquery-web-service-api  301
 /easyquery-js/getting-started/javascript-query-builder-with-nodejs  /easyquery-js/easyquery-web-service-api  301
+/easyquery-net/changelog  /easyquery-net/release-notes/changelog  301
+/easyquery-net/tutorials/data-model-creation-loading  /easyquery-net/tutorials/version-3-x-tutorials/data-model-creation-loading  301
+/easyquery-net/getting-started/working-with-data-model  /easyquery-net/tutorials/working-with-data-model  301
+/easyquery-net/tutorials/managing-result-grid-client-side  /easyquery-net/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats  301
+/easyquery-js/easyquery-server-api  /easyquery-js/easyquery-web-service-api  301
+/ersk/aistant-console  /ersk/overview  301
+/ersk/articles  /ersk/overview  301
+
+# The RazorUI pages' classes (AspNetCore.Pages_*) are compiled views, no longer in the generated API reference.
+# The edge function lower-cases their old .html addresses first; these rules take them to the RazorUI namespace.
+/easyquery-net/api/aspnetcore  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_easyquery_datafiltering  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_easyquery_advancedsearch  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_easyquery_adhocreporting  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_shared_easyquery__datafiltering  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_shared_easyquery__advancedsearch  /easyquery-net/api/korzh.easyquery.razorui  301
+/easyquery-net/api/aspnetcore.pages_shared_easyquery__adhocreporting  /easyquery-net/api/korzh.easyquery.razorui  301
 
 # The docs sites, proxied (200!) to each site's production deploy, built from its repository's main. Before the
 # cutover (docs.korzh.com plan, step 6.3) they pointed at the dev branch deploys. The .NET rule keeps the trailing
